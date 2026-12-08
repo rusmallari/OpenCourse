@@ -1,1 +1,1 @@
-# CourseCraft
+# OpenCourse
