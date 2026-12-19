@@ -1,5 +1,7 @@
 from loader import Catalog
 from llm import parse_preferences
+from scheduler import generate_schedules
+from visualization import display_schedules
 
 
 def main():
@@ -54,6 +56,11 @@ def main():
             continue
 
         print("\nPreferences successfully processed.")
+        print("\nGenerating schedules...")
+
+        schedules = generate_schedules(catalog, prefs)
+
+        display_schedules(schedules, limit=3)
 
 
 if __name__ == "__main__":
